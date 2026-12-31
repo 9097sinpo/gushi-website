@@ -1,16 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-  <defs>
-    <linearGradient id="bm" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2f9460"/>
-      <stop offset="1" stop-color="#14532d"/>
-    </linearGradient>
-  </defs>
-  <rect width="48" height="48" rx="13" fill="url(#bm)"/>
-  <path d="M24 39V21" stroke="#f3d27a" stroke-width="2.6" stroke-linecap="round"/>
-  <ellipse cx="18.6" cy="25" rx="3.4" ry="5.6" transform="rotate(-38 18.6 25)" fill="#f3d27a"/>
-  <ellipse cx="29.4" cy="25" rx="3.4" ry="5.6" transform="rotate(38 29.4 25)" fill="#f3d27a"/>
-  <ellipse cx="19" cy="17.5" rx="3" ry="5" transform="rotate(-38 19 17.5)" fill="#f3d27a"/>
-  <ellipse cx="29" cy="17.5" rx="3" ry="5" transform="rotate(38 29 17.5)" fill="#f3d27a"/>
-  <path d="M24 38c-6.4-.6-10-4.4-10.6-9.4 5.6.4 9.4 3.8 10.6 9.4z" fill="#8fd19e"/>
-  <circle cx="24" cy="10" r="2.6" fill="#f3d27a"/>
-</svg>
+# 亳州市谷实农业有限公司 · 官网
+
+纯静态网站（HTML + CSS + JS，无外部依赖、无框架），可离线直接打开预览。
+主题：**道地中药材种植为核心，突出种植、初加工、销售**。白芍、菊花、丹参、牡丹、紫菀、白术等仅为部分种植品种示例，实际品种很多。
+
+## 目录结构
+
+```
+gushi_web/
+├─ index.html          首页（种植品种 / 核心业务 / 全链条）
+├─ about.html          关于我们（公司简介 / 经营范围 / 优势）
+├─ products.html       产品与服务（中草药种植 / 初加工与销售 / 综合农业 / 农机农服 / 休闲观光 / 技术服务）
+├─ contact.html        联系我们
+├─ assets/
+│  ├─ css/style.css    全站样式
+│  ├─ js/main.js       交互脚本（导航 / 筛选 / 动画 / 表单）
+│  └─ favicon.svg      网站图标
+└─ README.md
+```
+
+## 文案合规口径（重要，改稿时请遵守）
+
+- **严格按营业执照登记的经营范围写**：中草药种植；食用农产品初加工；非食用农产品初加工；农副产品销售；食用农产品零售；谷物销售；初级农产品收购；互联网销售（除销售需要许可的商品）；农产品的生产、销售、加工、运输、贮藏及其他相关服务；谷物/豆类/薯类/蔬菜/水果/坚果/园艺产品/草种植；机械设备销售与租赁；农作物秸秆处理及加工利用服务；休闲观光活动；技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广。
+- **许可项目**（食品销售、水产养殖、家禽饲养）必须注明“依法须经批准后方可开展”。
+- **不得出现**“中药加工”“中药饮片”“中药/药品销售”等表述：公司只有农产品初加工能力，没有药品/饮片相关许可证。产品页已加免责声明，请保留。
+- 药材卡片只描述品种与产地属性，不写疗效/功效承诺；品种列举须带“等/多种”并注明仅为部分示例，不要写成“几大主打”。
+- 全站突出 **中药材种植、初加工、销售** 三个环节。
+
+## 本地预览
+
+直接双击 `index.html` 用浏览器打开即可；或在本目录执行 `npx serve .`。
+
+## 上线前必须替换的占位符（全局搜索替换）
+
+| 占位符 | 含义 | 出现位置 |
+| --- | --- | --- |
+| `安徽省亳州市XX区XX路XX号` | 公司地址 | 四个页面页脚、contact.html |
+| `0558-XXXXXXX` | 联系电话（0558 为亳州区号） | 四个页面页脚、contact.html |
+| `XXX@XXX.com` | 联系邮箱（contact.html 表单的 `data-mail` 属性也要改） | 四个页面页脚、contact.html、main.js 兜底值 |
+| `皖ICP备XXXXXXXX号` | ICP 备案号（用 pages.dev 等境外托管可删掉这行） | 四个页面页脚 |
+
+## 免费部署（Cloudflare Pages）
+
+1. 打开 https://dash.cloudflare.com/sign-up 注册（免费，不绑卡），邮箱验证。
+2. 左侧 **Workers & Pages → Create → Pages → Upload assets**。
+3. 项目名填 `gushi-agriculture`（决定网址 `https://gushi-agriculture.pages.dev`，被占用就换 `gushi-agri` 等）。
+4. 上传 zip 或直接上传文件夹，点 **Deploy site**，约 30 秒出网址。
+5. 以后改内容：重新上传一次新版本即可，网址不变。
+
+## 说明
+
+- 联系表单是纯静态方案：提交后调用访客本机邮件客户端（mailto）生成邮件草稿，无需后端。
+- 页面内所有插画、图标、Logo 均为内联 SVG，无外部图片/字体请求，国内访问不依赖任何 CDN。
+- 无 JS 时内容默认可见（`.js` 类渐进增强），脚本失败不会白屏。
