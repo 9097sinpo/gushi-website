@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="丹参花插画">
+  <rect width="320" height="180" fill="#f5f3e6"/>
+  <ellipse cx="160" cy="166" rx="118" ry="12" fill="#e6ecd4"/>
+  <path d="M160 164 C160 132 162 110 160 60" stroke="#4b8a5a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M160 142 C137 138 120 124 112 106 C134 108 152 122 160 134 Z" fill="#5f9e6c"/>
+  <path d="M160 132 C184 126 202 112 212 94 C190 96 172 108 160 122 Z" fill="#6fac7c"/>
+  <g>
+    <ellipse cx="152" cy="70" rx="9" ry="13" fill="#7a66cc"/>
+    <ellipse cx="170" cy="64" rx="9" ry="13" fill="#8b78d8"/>
+    <ellipse cx="150" cy="52" rx="9" ry="13" fill="#8b78d8"/>
+    <ellipse cx="170" cy="48" rx="8" ry="12" fill="#7a66cc"/>
+    <ellipse cx="158" cy="36" rx="8" ry="12" fill="#7a66cc"/>
+    <ellipse cx="166" cy="86" rx="8" ry="11" fill="#6f5bc4"/>
+  </g>
+  <g fill="#f2e8a8">
+    <circle cx="152" cy="70" r="2.4"/>
+    <circle cx="170" cy="64" r="2.4"/>
+    <circle cx="150" cy="52" r="2.4"/>
+    <circle cx="170" cy="48" r="2.2"/>
+    <circle cx="158" cy="36" r="2.2"/>
+    <circle cx="166" cy="86" r="2.2"/>
+  </g>
+</svg>
