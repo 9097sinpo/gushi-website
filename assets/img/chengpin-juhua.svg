@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="干菊花（初加工成品）插画">
+  <rect width="320" height="180" fill="#f5f3e6"/>
+  <ellipse cx="160" cy="158" rx="110" ry="10" fill="#e6ecd4"/>
+  <g fill="#d9a441">
+    <circle cx="126" cy="114" r="24"/>
+    <circle cx="160" cy="104" r="26" fill="#e0b254"/>
+    <circle cx="196" cy="116" r="22"/>
+  </g>
+  <g fill="none" stroke="#b8883b" stroke-width="2" stroke-dasharray="3 5">
+    <circle cx="126" cy="114" r="16"/>
+    <circle cx="160" cy="104" r="18"/>
+    <circle cx="196" cy="116" r="14"/>
+  </g>
+  <g fill="#a8762c">
+    <circle cx="126" cy="114" r="7"/>
+    <circle cx="160" cy="104" r="8"/>
+    <circle cx="196" cy="116" r="6.5"/>
+  </g>
+  <path d="M84 132 L236 132 L224 158 C220 164 204 166 160 166 C116 166 100 164 96 158 Z" fill="#c99b5c"/>
+  <path d="M84 132 L236 132 L232 144 L88 144 Z" fill="#b98848"/>
+</svg>
