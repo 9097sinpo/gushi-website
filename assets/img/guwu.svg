@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="谷物（麦穗）插画">
+  <rect width="320" height="180" fill="#f7f3e2"/>
+  <ellipse cx="160" cy="166" rx="120" ry="12" fill="#e9e2bf"/>
+  <g stroke="#b98f2c" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M112 164 C112 138 112 116 114 92"/>
+    <path d="M160 164 C160 132 160 108 160 84"/>
+    <path d="M208 164 C208 138 208 118 206 94"/>
+  </g>
+  <g fill="#e6b64a">
+    <ellipse cx="150" cy="78" rx="7" ry="12" transform="rotate(-30 150 78)"/>
+    <ellipse cx="170" cy="78" rx="7" ry="12" transform="rotate(30 170 78)"/>
+    <ellipse cx="150" cy="92" rx="7" ry="12" transform="rotate(-30 150 92)"/>
+    <ellipse cx="170" cy="92" rx="7" ry="12" transform="rotate(30 170 92)"/>
+    <ellipse cx="150" cy="106" rx="7" ry="12" transform="rotate(-30 150 106)"/>
+    <ellipse cx="170" cy="106" rx="7" ry="12" transform="rotate(30 170 106)"/>
+    <ellipse cx="160" cy="68" rx="7" ry="12"/>
+  </g>
+  <g fill="#e9bd57">
+    <ellipse cx="102" cy="86" rx="6" ry="11" transform="rotate(-30 102 86)"/>
+    <ellipse cx="122" cy="86" rx="6" ry="11" transform="rotate(30 122 86)"/>
+    <ellipse cx="102" cy="100" rx="6" ry="11" transform="rotate(-30 102 100)"/>
+    <ellipse cx="122" cy="100" rx="6" ry="11" transform="rotate(30 122 100)"/>
+    <ellipse cx="112" cy="78" rx="6" ry="11"/>
+    <ellipse cx="196" cy="88" rx="6" ry="11" transform="rotate(-30 196 88)"/>
+    <ellipse cx="216" cy="88" rx="6" ry="11" transform="rotate(30 216 88)"/>
+    <ellipse cx="196" cy="102" rx="6" ry="11" transform="rotate(-30 196 102)"/>
+    <ellipse cx="216" cy="102" rx="6" ry="11" transform="rotate(30 216 102)"/>
+    <ellipse cx="206" cy="80" rx="6" ry="11"/>
+  </g>
+</svg>
