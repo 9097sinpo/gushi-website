@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="水果插画">
+  <rect width="320" height="180" fill="#f5f3e6"/>
+  <ellipse cx="160" cy="166" rx="118" ry="12" fill="#e6ecd4"/>
+  <circle cx="124" cy="112" r="38" fill="#d9534a"/>
+  <path d="M124 66 C122 54 128 46 136 42 C136 52 132 60 124 66 Z" fill="#6fac7c"/>
+  <circle cx="110" cy="100" r="8" fill="#e8786f" opacity="0.7"/>
+  <circle cx="196" cy="110" r="32" fill="#f2a976"/>
+  <circle cx="196" cy="110" r="24" fill="#f7bd92"/>
+  <path d="M196 78 C196 70 200 64 206 60 C206 68 202 74 196 78 Z" fill="#6fac7c"/>
+  <path d="M226 138 C238 128 244 114 244 100 C234 108 228 122 226 138 Z" fill="#8fc47a"/>
+  <circle cx="150" cy="140" r="18" fill="#e8b24a"/>
+</svg>
