@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="白芍（芍药花）插画">
+  <rect width="320" height="180" fill="#f5f3e6"/>
+  <ellipse cx="160" cy="166" rx="118" ry="12" fill="#e6ecd4"/>
+  <path d="M160 164 C158 140 160 120 160 96" stroke="#4b8a5a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M160 138 C138 132 122 116 116 98 C136 102 152 114 160 128 Z" fill="#5f9e6c"/>
+  <path d="M160 124 C184 118 202 102 208 84 C188 88 170 100 160 112 Z" fill="#6fac7c"/>
+  <g>
+    <ellipse cx="160" cy="58" rx="16" ry="27" fill="#f8dce7" transform="rotate(0 160 88)"/>
+    <ellipse cx="160" cy="58" rx="16" ry="27" fill="#f3c4d7" transform="rotate(45 160 88)"/>
+    <ellipse cx="160" cy="58" rx="16" ry="27" fill="#f8dce7" transform="rotate(90 160 88)"/>
+    <ellipse cx="160" cy="58" rx="16" ry="27" fill="#f3c4d7" transform="rotate(135 160 88)"/>
+    <ellipse cx="160" cy="58" rx="16" ry="27" fill="#f8dce7" transform="rotate(180 160 88)"/>
+    <ellipse cx="160" cy="58" rx="16" ry="27" fill="#f3c4d7" transform="rotate(225 160 88)"/>
+    <ellipse cx="160" cy="58" rx="16" ry="27" fill="#f8dce7" transform="rotate(270 160 88)"/>
+    <ellipse cx="160" cy="58" rx="16" ry="27" fill="#f3c4d7" transform="rotate(315 160 88)"/>
+  </g>
+  <circle cx="160" cy="88" r="11" fill="#f2c14e"/>
+  <circle cx="156" cy="84" r="2.2" fill="#d99a2b"/>
+  <circle cx="164" cy="89" r="2.2" fill="#d99a2b"/>
+  <circle cx="160" cy="93" r="2" fill="#d99a2b"/>
+</svg>
