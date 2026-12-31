@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="蔬菜插画">
+  <rect width="320" height="180" fill="#f5f3e6"/>
+  <ellipse cx="160" cy="166" rx="118" ry="12" fill="#e6ecd4"/>
+  <circle cx="128" cy="112" r="44" fill="#8fc47a"/>
+  <circle cx="128" cy="112" r="32" fill="#a4d28f"/>
+  <circle cx="128" cy="112" r="18" fill="#badfa6"/>
+  <path d="M128 68 C112 76 104 92 102 112" stroke="#6aa35c" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M128 68 C144 76 152 92 154 112" stroke="#6aa35c" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M214 92 L246 92 L232 154 C230 162 220 164 214 162 C208 160 206 156 208 150 Z" fill="#e08a3c"/>
+  <path d="M214 92 L246 92 L243 108 L217 108 Z" fill="#e79a52"/>
+  <g fill="#5f9e6c">
+    <path d="M230 92 C222 78 222 66 228 56 C230 68 232 78 230 92 Z"/>
+    <path d="M234 92 C238 76 246 68 256 64 C250 74 244 84 234 92 Z"/>
+    <path d="M226 92 C220 80 212 74 202 72 C210 80 216 86 226 92 Z"/>
+  </g>
+</svg>
