@@ -12,8 +12,25 @@
   <script>document.documentElement.classList.add("js");</script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "亳州市谷实农业有限公司",
+    "alternateName": "谷实农业",
+    "description": "立足安徽亳州，专注道地中药材种植、农产品初加工与农副产品销售。",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "亳州市",
+      "addressRegion": "安徽省",
+      "addressCountry": "CN"
+    }
+  }
+  </script>
 </head>
 <body>
+
+<a class="skip-link" href="#main">跳到主要内容</a>
 
 <!-- ================= Header ================= -->
 <header class="site-header" id="siteHeader">
@@ -45,6 +62,7 @@
       <a href="index.html" class="active" aria-current="page">首页</a>
       <a href="about.html">关于我们</a>
       <a href="products.html">产品与服务</a>
+      <a href="culture.html">药都文化</a>
       <a href="contact.html">联系我们</a>
       <a href="contact.html" class="btn btn-primary btn-sm nav-cta">合作咨询</a>
     </nav>
@@ -55,7 +73,7 @@
   </div>
 </header>
 
-<main>
+<main id="main">
   <!-- ================= Hero ================= -->
   <section class="hero">
     <div class="container hero-grid">
@@ -64,13 +82,13 @@
           <span class="dot">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
           </span>
-          安徽亳州 · 中华药都
+          华佗故里 · 中华药都
         </span>
 
         <h1>根植中华药都<br>种好<em>道地药材</em></h1>
 
         <p class="hero-lead">
-          亳州市谷实农业有限公司专注道地药材种植（如白芍、菊花、丹参、牡丹、紫菀、白术等），配套农产品初加工能力，兼营农副产品销售、综合种植养殖、农机农服与农业技术服务。
+          亳州市谷实农业有限公司立身神医华佗故里、中华药都——安徽亳州，承千年本草文脉，专注道地药材种植（如白芍、菊花、丹参、牡丹、紫菀、白术等），配套农产品初加工能力，兼营农副产品销售、综合种植养殖、农机农服与农业技术服务。
         </p>
 
         <div class="hero-actions">
@@ -284,36 +302,42 @@
 
       <div class="product-grid">
         <article class="product-card reveal">
+          <div class="pc-art"><img src="assets/img/baishao.svg" alt="白芍（芍药花）插画" width="320" height="180" loading="lazy"></div>
           <span class="pc-tag">道地药材 · 亳白芍</span>
           <h3>白芍</h3>
           <p>亳州“四大亳药”之一，多年生草本，以根入药，是亳州传统道地药材代表品种。</p>
           <div class="pc-items"><span>亳白芍</span><span>根类药材</span><span>多年生</span></div>
         </article>
         <article class="product-card reveal reveal-delay-1">
+          <div class="pc-art"><img src="assets/img/juhua.svg" alt="菊花插画" width="320" height="180" loading="lazy"></div>
           <span class="pc-tag">道地药材 · 亳菊</span>
           <h3>菊花</h3>
           <p>亳州传统道地药材“亳菊”，朵大色白、香气清雅，为亳州传统种植品种。</p>
           <div class="pc-items"><span>亳菊</span><span>花类药材</span></div>
         </article>
         <article class="product-card reveal reveal-delay-2">
+          <div class="pc-art"><img src="assets/img/danshen.svg" alt="丹参花插画" width="320" height="180" loading="lazy"></div>
           <span class="pc-tag">大宗药材</span>
           <h3>丹参</h3>
           <p>唇形科草本，以根入药，外皮砖红色，是常用大宗药材品种。</p>
           <div class="pc-items"><span>根类药材</span><span>大宗药材</span></div>
         </article>
         <article class="product-card reveal">
+          <div class="pc-art"><img src="assets/img/mudan.svg" alt="牡丹花插画" width="320" height="180" loading="lazy"></div>
           <span class="pc-tag">道地药材 · 丹皮</span>
           <h3>牡丹（丹皮）</h3>
           <p>以牡丹干燥根皮入药，习称“丹皮”，为亳州传统药材种植品种。</p>
           <div class="pc-items"><span>丹皮</span><span>根皮类药材</span></div>
         </article>
         <article class="product-card reveal reveal-delay-1">
+          <div class="pc-art"><img src="assets/img/ziwan.svg" alt="紫菀花插画" width="320" height="180" loading="lazy"></div>
           <span class="pc-tag">常用药材</span>
           <h3>紫菀</h3>
           <p>菊科草本，以根及根茎入药，亳州传统种植品种之一。</p>
           <div class="pc-items"><span>根类药材</span><span>常用药材</span></div>
         </article>
         <article class="product-card reveal reveal-delay-2">
+          <div class="pc-art"><img src="assets/img/baizhu.svg" alt="白术花插画" width="320" height="180" loading="lazy"></div>
           <span class="pc-tag">常用药材</span>
           <h3>白术</h3>
           <p>菊科草本，以根茎入药，是常用大宗药材品种。</p>
@@ -549,6 +573,42 @@
     </div>
   </section>
 
+  <!-- ================= 药都文脉 ================= -->
+  <section class="section section-paper" id="culture">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">药都文脉</span>
+        <h2>华佗故里 · 千年药香</h2>
+        <p>亳州古称谯郡，是东汉神医华佗的故里，也是闻名遐迩的“中华药都”。从神农尝百草到《本草纲目》，从华祖庵的千年香烟到今日药市的车马辐辏，这方土地上的本草故事，绵延不断。</p>
+      </div>
+
+      <div class="culture-grid">
+        <article class="culture-card reveal">
+          <span class="cc-era">东汉 · 神医</span>
+          <h3>神医华佗</h3>
+          <p>华佗字元化，沛国谯县（今安徽亳州）人。创“麻沸散”、编“五禽戏”，被后世尊为“神医”，故里亳州至今存有华祖庵供人凭吊。</p>
+        </article>
+        <article class="culture-card reveal reveal-delay-1">
+          <span class="cc-era">千年 · 药都</span>
+          <h3>中华药都</h3>
+          <p>亳州药材种植与集散历史悠久，与河北安国、江西樟树、河南禹州并称“四大药都”，素有“中华药都”之誉。</p>
+        </article>
+        <article class="culture-card reveal reveal-delay-2">
+          <span class="cc-era">本草 · 千年</span>
+          <h3>本草千年</h3>
+          <p>自《神农本草经》而下，历代本草典籍薪火相传；白芍、菊花、丹参、牡丹等道地药材，在亳州沃土之上生生不息。</p>
+        </article>
+      </div>
+
+      <div class="reveal" style="margin-top:36px;text-align:center;">
+        <a href="culture.html" class="btn btn-ghost">
+          走进药都文化
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= CTA ================= -->
   <section class="section">
     <div class="container">
@@ -605,6 +665,7 @@
           <li><a href="index.html">首页</a></li>
           <li><a href="about.html">关于我们</a></li>
           <li><a href="products.html">产品与服务</a></li>
+          <li><a href="culture.html">药都文化</a></li>
           <li><a href="contact.html">联系我们</a></li>
         </ul>
       </div>
